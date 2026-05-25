@@ -503,8 +503,8 @@ h3 {
   }
 
   .hero-media img {
-    object-fit: cover;
-    object-position: 52% center;
+    object-fit: contain;
+    object-position: right bottom;
     transform: none;
   }
 
