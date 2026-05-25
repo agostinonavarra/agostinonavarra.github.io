@@ -123,13 +123,17 @@ img {
   position: absolute;
 }
 
+.hero-media picture,
 .hero-media img {
   height: 100%;
+  width: 100%;
+}
+
+.hero-media img {
   margin-left: auto;
   object-fit: cover;
   object-position: center top;
   transform-origin: center;
-  width: 100%;
 }
 
 .hero-content {

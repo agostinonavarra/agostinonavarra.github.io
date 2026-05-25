@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     >
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=20260526-mobile">
   </head>
   <body>
     <header class="site-header">
@@ -35,7 +35,10 @@
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-media" aria-hidden="true">
-          <img src="assets/agostino-navarra.jpeg" alt="">
+          <picture>
+            <source media="(max-width: 860px)" srcset="assets/agostino-navarra-mobile.jpeg">
+            <img src="assets/agostino-navarra.jpeg" alt="">
+          </picture>
         </div>
         <div class="hero-content">
           <p class="eyebrow">Help Desk L2 & tecnologia</p>

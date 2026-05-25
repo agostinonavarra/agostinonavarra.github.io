@@ -9,6 +9,7 @@ competenze IT, progetti digitali e contatti.
 - `styles.css`: layout responsive, colori e tipografia.
 - `script.js`: aggiornamento automatico dell'anno nel footer.
 - `assets/agostino-navarra.jpeg`: foto principale del sito.
+- `assets/agostino-navarra-mobile.jpeg`: foto ottimizzata per smartphone.
 - `assets/hero-abstract.png`: immagine hero alternativa.
 
 ## Personalizzazione rapida
